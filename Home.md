@@ -1,1 +1,2 @@
-# **Descargar Fasta desde PDB ID**
+# Recurso
+**Descargar Fasta desde PDB ID**
